@@ -6,23 +6,18 @@ import (
 	"fmt"
 	"log"
 	"maps"
-	"os"
 	"slices"
 	"strconv"
 	"strings"
+
+	"github.com/utahcon/adventofcode_2026/internal/input"
 )
 
 func main() {
 	count := flag.Int("count", 3, "Count of numbers to consider")
-	useReal := flag.Bool("real", false, "Use real data")
 	flag.Parse()
 
-	filename := "test.input"
-	if *useReal {
-		filename = "real.input"
-	}
-
-	data, err := os.ReadFile(filename)
+	data, err := input.Read()
 	if err != nil {
 		log.Fatal(err)
 	}
