@@ -10,6 +10,10 @@ The code here is only the end result. For my thought process, wrong turns and ex
 
 👉 **[utahcon.dev](https://utahcon.dev)**
 
+| Day | Code | Blog post |
+|-----|------|-----------|
+| 1 | [day1](day1) | [Day 1](https://utahcon.dev/post/2026-12-01_advent_of_code_day_1/) |
+
 ## Layout
 
 Each day has its own directory (`day1`, `day2`, …) containing the solution and its tests.
